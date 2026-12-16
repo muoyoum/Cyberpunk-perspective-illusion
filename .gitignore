@@ -1,0 +1,16 @@
+# dependencies (installed with npm install)
+node_modules/
+
+# local Claude Code settings
+.claude/
+
+# reference-only material, kept locally and not used by the scene
+/cankao/
+/art-refs/
+
+# logs, temporary frames and QC output
+*.log
+stills/
+qc/
+.tmp*
+__pycache__/
